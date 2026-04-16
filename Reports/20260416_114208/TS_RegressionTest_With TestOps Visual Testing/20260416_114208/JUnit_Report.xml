@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_RegressionTest_With TestOps Visual Testing" time="36.199" tests="2" failures="1" errors="0">
+   <testsuite name="TS_RegressionTest_With TestOps Visual Testing" tests="2" failures="1" errors="0" time="36.199" skipped="0" timestamp="2026-04-16T04:42:10.793Z" hostname="lieu.huynh - 10.18.45.109" id="Test Suites/TS_RegressionTest_With TestOps Visual Testing">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208"/>
+         <property name="logFiles" value="/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/execution0.log, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/console0.log"/>
+         <property name="attachments" value="keyes/keyes-Login Dialog Origin.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314541882.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot TC1, keyes/keyes-Login Dialog With Data.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314544099.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot with data TC1, keyes/keyes-Appointment Dialog Origin.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314557118.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Appointment TC2, keyes/keyes-Facilty.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314558690.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Facilty TC2, keyes/keyes-Medicare.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314559802.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Medicare TC2, keyes/keyes-Visit Date.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314562387.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Visit Date TC2, keyes/keyes-Appointment Dialog With Data.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314564241.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Appointment Dialog With Data TC2, keyes/keyes-Review Appoitment.png, /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314566823.png"/>
+         <property name="executionBindingVariables" value="[&#xa;  {&#xa;    &quot;value&quot;: &quot;John Doe&quot;,&#xa;    &quot;isDefault&quot;: false,&#xa;    &quot;name&quot;: &quot;Username&quot;,&#xa;    &quot;masked&quot;: false&#xa;  },&#xa;  {&#xa;    &quot;value&quot;: &quot;ThisIsNotAPassword&quot;,&#xa;    &quot;isDefault&quot;: false,&#xa;    &quot;name&quot;: &quot;Password&quot;,&#xa;    &quot;masked&quot;: false&#xa;  }&#xa;]"/>
+         <property name="hostName" value="lieu.huynh - 10.18.45.109"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="11.1.1.0"/>
+         <property name="browser" value="Chrome 146.0.7680.165"/>
+         <property name="userFullName" value="lieuht"/>
+         <property name="hostAddress" value="10.18.45.109"/>
+         <property name="sessionId" value="4dc90ec7a4f645bbe84aa6533c806605"/>
+         <property name="projectName" value="TestOps Visual Testing Sample"/>
+         <property name="seleniumVersion" value="4.39.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing" time="14.252" classname="Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) Login...":"TestObject - \u0027Object Repository/Vision_Common/Login_Dialog\u0027","(Default) Passw...":"ThisIsNotAPassword","(Default) Usern...":"John Doe"}]]></property>
+         </properties>
+         <system-out><![CDATA[16-04-2026T11:42:11 - [TEST_CASE][PASSED] - Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing: Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing
+
+16-04-2026T11:42:11 - [TEST_STEP][PASSED] - comment("Story: Login to CURA system"): Story: Login to CURA system
+
+16-04-2026T11:42:12 - [MESSAGE][INFO] - Story: Login to CURA system
+
+16-04-2026T11:42:12 - [TEST_STEP][PASSED] - comment("Given that the user has the valid login information"): Given that the user has the valid login information
+
+16-04-2026T11:42:12 - [MESSAGE][INFO] - Given that the user has the valid login information
+
+16-04-2026T11:42:12 - [TEST_STEP][PASSED] - openBrowser(G_SiteURL): Browser is opened with url: 'http://demoaut.katalon.com'
+
+16-04-2026T11:42:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+16-04-2026T11:42:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-04-2026T11:42:20 - [MESSAGE][PASSED] - Browser is opened with url: 'http://demoaut.katalon.com'
+
+16-04-2026T11:42:20 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+16-04-2026T11:42:20 - [MESSAGE][PASSED] - Current window maximized
+
+16-04-2026T11:42:20 - [TEST_STEP][PASSED] - click(findTestObject("Page_CuraHomepage/btn_MakeAppointment")): Object: 'Object Repository/Page_CuraHomepage/btn_MakeAppointment' is clicked on
+
+16-04-2026T11:42:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_CuraHomepage/btn_MakeAppointment' is clicked on
+
+16-04-2026T11:42:21 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Login Dialog Origin", LoginObject): Taking screenshot successfully
+
+16-04-2026T11:42:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:21 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:21 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Login Dialog Origin.png]]
+
+16-04-2026T11:42:21 - [TEST_STEP][PASSED] - takeElementScreenshot(LoginObject): Taking screenshot successfully
+
+16-04-2026T11:42:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:22 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:22 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314541882.png]]
+
+16-04-2026T11:42:22 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot TC1"): Taking screenshot successfully
+
+16-04-2026T11:42:22 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot TC1]]
+
+16-04-2026T11:42:22 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/txt_UserName"), Username): Text 'John Doe' is set on object 'Object Repository/Page_Login/txt_UserName'
+
+16-04-2026T11:42:23 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Page_Login/txt_UserName'
+
+16-04-2026T11:42:23 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/txt_Password"), Password): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/txt_Password'
+
+16-04-2026T11:42:23 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/txt_Password'
+
+16-04-2026T11:42:23 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Login Dialog With Data", LoginObject): Taking screenshot successfully
+
+16-04-2026T11:42:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:24 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Login Dialog With Data.png]]
+
+16-04-2026T11:42:24 - [TEST_STEP][PASSED] - takeElementScreenshot(LoginObject): Taking screenshot successfully
+
+16-04-2026T11:42:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:24 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314544099.png]]
+
+16-04-2026T11:42:24 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot with data TC1"): Taking screenshot successfully
+
+16-04-2026T11:42:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot with data TC1]]
+
+16-04-2026T11:42:24 - [TEST_STEP][PASSED] - comment("When he logins to CURA system"): When he logins to CURA system
+
+16-04-2026T11:42:24 - [MESSAGE][INFO] - When he logins to CURA system
+
+16-04-2026T11:42:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+16-04-2026T11:42:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+16-04-2026T11:42:25 - [TEST_STEP][PASSED] - comment("Then he should be able to login successfully"): Then he should be able to login successfully
+
+16-04-2026T11:42:25 - [MESSAGE][INFO] - Then he should be able to login successfully
+
+16-04-2026T11:42:25 - [TEST_STEP][PASSED] - landingPage = verifyElementPresent(findTestObject("Page_CuraAppointment/div_Appointment"), G_Timeout): Object 'Object Repository/Page_CuraAppointment/div_Appointment' is present
+
+16-04-2026T11:42:26 - [MESSAGE][PASSED] - Object 'Object Repository/Page_CuraAppointment/div_Appointment' is present
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+16-04-2026T11:42:26 - [MESSAGE][PASSED] - Browser is closed
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - Start listener action : terminateRunningWebDrivers: null
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - cleanup(): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing" time="20.848" classname="Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing" status="FAILED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) Medic...":"TestObject - \u0027Object Repository/Vision_Common/Medicare_Choices\u0027","(Default) Comme...":"TestObject - \u0027Object Repository/Vision_Common/Comment_Label\u0027","(Default) MakeA...":"TestObject - \u0027Object Repository/Vision_Common/Make_Appointment_Label\u0027","(Default) Appoi...":"TestObject - \u0027Object Repository/Vision_Common/Make_Appointment_Dialog\u0027","(Default) Facil...":"TestObject - \u0027Object Repository/Vision_Common/Facility_Combobox\u0027","(Default) DateO...":"TestObject - \u0027Object Repository/Vision_Common/Date_Input\u0027"}]]></property>
+         </properties>
+         <failure type="FAILED" message="Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present &#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)&#xa;	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)&#xa;	at S0.run(S0.groovy:40)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page &#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 18 more&#xa;"/>
+         <system-out><![CDATA[16-04-2026T11:42:26 - [TEST_CASE][FAILED] - Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing: Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - comment("Story: Book an appointment"): Story: Book an appointment
+
+16-04-2026T11:42:26 - [MESSAGE][INFO] - Story: Book an appointment
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - comment("Given that the user has logged into their account"): Given that the user has logged into their account
+
+16-04-2026T11:42:26 - [MESSAGE][INFO] - Given that the user has logged into their account
+
+16-04-2026T11:42:26 - [TEST_STEP][PASSED] - openBrowser(G_SiteURL): Browser is opened with url: 'http://demoaut.katalon.com'
+
+16-04-2026T11:42:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+16-04-2026T11:42:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-04-2026T11:42:32 - [MESSAGE][PASSED] - Browser is opened with url: 'http://demoaut.katalon.com'
+
+16-04-2026T11:42:32 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+16-04-2026T11:42:33 - [MESSAGE][PASSED] - Current window maximized
+
+16-04-2026T11:42:33 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Common Test Cases/Login"), ["Username":"John Doe", "Password":"ThisIsNotAPassword"], STOP_ON_FAILURE): Call Test Case 'Test Cases/Common Test Cases/Login' successfully
+
+16-04-2026T11:42:33 - [TEST_CASE][PASSED] - Test Cases/Common Test Cases/Login: Test Cases/Common Test Cases/Login
+
+16-04-2026T11:42:33 - [TEST_STEP][PASSED] - click(findTestObject("Page_CuraHomepage/btn_MakeAppointment")): Object: 'Object Repository/Page_CuraHomepage/btn_MakeAppointment' is clicked on
+
+16-04-2026T11:42:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_CuraHomepage/btn_MakeAppointment' is clicked on
+
+16-04-2026T11:42:33 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/txt_UserName"), Username): Text 'John Doe' is set on object 'Object Repository/Page_Login/txt_UserName'
+
+16-04-2026T11:42:34 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Page_Login/txt_UserName'
+
+16-04-2026T11:42:34 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/txt_Password"), Password): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/txt_Password'
+
+16-04-2026T11:42:35 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/txt_Password'
+
+16-04-2026T11:42:35 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+16-04-2026T11:42:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+16-04-2026T11:42:35 - [TEST_STEP][PASSED] - landingPage = verifyElementPresent(findTestObject("Page_CuraAppointment/div_Appointment"), G_Timeout): Object 'Object Repository/Page_CuraAppointment/div_Appointment' is present
+
+16-04-2026T11:42:36 - [MESSAGE][PASSED] - Object 'Object Repository/Page_CuraAppointment/div_Appointment' is present
+
+16-04-2026T11:42:36 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Common Test Cases/Login' successfully
+
+16-04-2026T11:42:36 - [TEST_STEP][PASSED] - comment("And Appointment page is displayed"): And Appointment page is displayed
+
+16-04-2026T11:42:36 - [MESSAGE][INFO] - And Appointment page is displayed
+
+16-04-2026T11:42:36 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Appointment Dialog Origin", AppointmentDialogObject): Taking screenshot successfully
+
+16-04-2026T11:42:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:37 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Appointment Dialog Origin.png]]
+
+16-04-2026T11:42:37 - [TEST_STEP][PASSED] - takeElementScreenshot(AppointmentDialogObject): Taking screenshot successfully
+
+16-04-2026T11:42:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:37 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314557118.png]]
+
+16-04-2026T11:42:37 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot Appointment TC2"): Taking screenshot successfully
+
+16-04-2026T11:42:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Appointment TC2]]
+
+16-04-2026T11:42:37 - [TEST_STEP][PASSED] - selectOptionByLabel(findTestObject("Page_CuraAppointment/lst_Facility"), "Hongkong CURA Healthcare Center", false): All options with label 'Hongkong CURA Healthcare Center' are selected in object 'Object Repository/Page_CuraAppointment/lst_Facility' 
+
+16-04-2026T11:42:38 - [MESSAGE][PASSED] - All options with label 'Hongkong CURA Healthcare Center' are selected in object 'Object Repository/Page_CuraAppointment/lst_Facility' 
+
+16-04-2026T11:42:38 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Facilty", FacilityObject): Taking screenshot successfully
+
+16-04-2026T11:42:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:38 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:38 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Facilty.png]]
+
+16-04-2026T11:42:38 - [TEST_STEP][PASSED] - takeElementScreenshot(FacilityObject): Taking screenshot successfully
+
+16-04-2026T11:42:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:38 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:38 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314558690.png]]
+
+16-04-2026T11:42:38 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot Facilty TC2"): Taking screenshot successfully
+
+16-04-2026T11:42:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Facilty TC2]]
+
+16-04-2026T11:42:39 - [TEST_STEP][PASSED] - check(findTestObject("Page_CuraAppointment/chk_Medicaid")): Object 'Object Repository/Page_CuraAppointment/chk_Medicaid' is checked
+
+16-04-2026T11:42:39 - [MESSAGE][PASSED] - Object 'Object Repository/Page_CuraAppointment/chk_Medicaid' is checked
+
+16-04-2026T11:42:39 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Medicare", MedicareChoicesObject): Taking screenshot successfully
+
+16-04-2026T11:42:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:39 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Medicare.png]]
+
+16-04-2026T11:42:39 - [TEST_STEP][PASSED] - takeElementScreenshot(MedicareChoicesObject): Taking screenshot successfully
+
+16-04-2026T11:42:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:40 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314559802.png]]
+
+16-04-2026T11:42:40 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot Medicare TC2"): Taking screenshot successfully
+
+16-04-2026T11:42:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Medicare TC2]]
+
+16-04-2026T11:42:40 - [TEST_STEP][PASSED] - check(findTestObject("Page_CuraAppointment/chk_Readmission")): Object 'Object Repository/Page_CuraAppointment/chk_Readmission' is checked
+
+16-04-2026T11:42:40 - [MESSAGE][PASSED] - Object 'Object Repository/Page_CuraAppointment/chk_Readmission' is checked
+
+16-04-2026T11:42:40 - [TEST_STEP][PASSED] - setText(findTestObject("Page_CuraAppointment/txt_VisitDate"), "27/12/2016"): Text '27/12/2016' is set on object 'Object Repository/Page_CuraAppointment/txt_VisitDate'
+
+16-04-2026T11:42:41 - [MESSAGE][PASSED] - Text '27/12/2016' is set on object 'Object Repository/Page_CuraAppointment/txt_VisitDate'
+
+16-04-2026T11:42:41 - [TEST_STEP][PASSED] - click(CommentLabelObject): Object: 'Object Repository/Vision_Common/Comment_Label' is clicked on
+
+16-04-2026T11:42:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Vision_Common/Comment_Label' is clicked on
+
+16-04-2026T11:42:41 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Visit Date", DateObject): Taking screenshot successfully
+
+16-04-2026T11:42:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:42 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:42 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Visit Date.png]]
+
+16-04-2026T11:42:42 - [TEST_STEP][PASSED] - takeElementScreenshot(DateObject): Taking screenshot successfully
+
+16-04-2026T11:42:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:42 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:42 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314562387.png]]
+
+16-04-2026T11:42:42 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot Visit Date TC2"): Taking screenshot successfully
+
+16-04-2026T11:42:43 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Visit Date TC2]]
+
+16-04-2026T11:42:43 - [TEST_STEP][PASSED] - setText(findTestObject("Page_CuraAppointment/txt_Comment"), "Please make appointment as soon as possible."): Text 'Please make appointment as soon as possible.' is set on object 'Object Repository/Page_CuraAppointment/txt_Comment'
+
+16-04-2026T11:42:43 - [MESSAGE][PASSED] - Text 'Please make appointment as soon as possible.' is set on object 'Object Repository/Page_CuraAppointment/txt_Comment'
+
+16-04-2026T11:42:43 - [TEST_STEP][PASSED] - comment("When he fills in valid information in Appointment page"): When he fills in valid information in Appointment page
+
+16-04-2026T11:42:43 - [MESSAGE][INFO] - When he fills in valid information in Appointment page
+
+16-04-2026T11:42:43 - [TEST_STEP][PASSED] - if (Random().nextBoolean()): Execute JavaScript 'document.querySelector("#appointment > div > div > div > h2").textContent = "Make New Appointment"' successfully
+
+16-04-2026T11:42:43 - [TEST_STEP][PASSED] - executeJavaScript("document.querySelector("#appointment > div > div > div > h2").textContent = "Make New Appointment"", null): Execute JavaScript 'document.querySelector("#appointment > div > div > div > h2").textContent = "Make New Appointment"' successfully
+
+16-04-2026T11:42:43 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelector("#appointment > div > div > div > h2").textContent = "Make New Appointment"' successfully
+
+16-04-2026T11:42:43 - [TEST_STEP][PASSED] - takeElementScreenshotAsCheckpoint("Appointment Dialog With Data", AppointmentDialogObject): Taking screenshot successfully
+
+16-04-2026T11:42:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:44 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Appointment Dialog With Data.png]]
+
+16-04-2026T11:42:44 - [TEST_STEP][PASSED] - takeElementScreenshot(AppointmentDialogObject): Taking screenshot successfully
+
+16-04-2026T11:42:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '10'
+
+16-04-2026T11:42:44 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314564241.png]]
+
+16-04-2026T11:42:44 - [TEST_STEP][PASSED] - takeScreenshot("Take screentshot Appointment Dialog With Data TC2"): Taking screenshot successfully
+
+16-04-2026T11:42:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/Take screentshot Appointment Dialog With Data TC2]]
+
+16-04-2026T11:42:44 - [TEST_STEP][PASSED] - click(findTestObject("Page_CuraAppointment/btn_BookAppointment")): Object: 'Object Repository/Page_CuraAppointment/btn_BookAppointment' is clicked on
+
+16-04-2026T11:42:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_CuraAppointment/btn_BookAppointment' is clicked on
+
+16-04-2026T11:42:45 - [TEST_STEP][PASSED] - takeFullPageScreenshotAsCheckpoint("Review Appoitment"): Taking screenshot successfully
+
+16-04-2026T11:42:46 - [MESSAGE][INFO] - 0 hidden object(s)
+
+16-04-2026T11:42:46 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|keyes/keyes-Review Appoitment.png]]
+
+16-04-2026T11:42:46 - [TEST_STEP][FAILED] - verifyTextPresent("Appointment Confirmation", false): Unable to verify text 'Appointment Confirmation' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+)
+
+16-04-2026T11:42:46 - [MESSAGE][FAILED] - Text 'Appointment Confirmation' is not present on page  (Root cause: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+
+16-04-2026T11:42:46 - [MESSAGE][FAILED] - Unable to verify text 'Appointment Confirmation' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+)
+[[ATTACHMENT|/Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Reports/20260416_114208/TS_RegressionTest_With TestOps Visual Testing/20260416_114208/1776314566823.png]]
+
+16-04-2026T11:42:46 - [TEST_STEP][PASSED] - Start listener action : terminateRunningWebDrivers: null
+
+16-04-2026T11:42:46 - [TEST_STEP][PASSED] - cleanup(): null]]></system-out>
+         <system-err><![CDATA[16-04-2026T11:42:26 - [TEST_CASE][FAILED] - Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing: Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more]]></system-err>
+      </testcase>
+      <system-out><![CDATA[16-04-2026T11:42:10 - [TEST_STEP][PASSED] - Start listener action : sampleBeforeTestSuite: null
+
+16-04-2026T11:42:10 - [TEST_STEP][PASSED] - KatalonHelper.updateInfo(): null
+
+16-04-2026T11:42:10 - [TEST_SUITE][FAILED] - TS_RegressionTest_With TestOps Visual Testing: null]]></system-out>
+      <system-err><![CDATA[16-04-2026T11:42:10 - [TEST_SUITE][FAILED] - TS_RegressionTest_With TestOps Visual Testing: null]]></system-err>
+   </testsuite>
+</testsuites>

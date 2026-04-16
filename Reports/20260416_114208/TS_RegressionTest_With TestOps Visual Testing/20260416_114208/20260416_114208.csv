@@ -1,0 +1,78 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_RegressionTest_With TestOps Visual Testing,Chrome 146.0.7680.165,,,16-04-2026 11:42:10,16-04-2026 11:42:52,41.238s,FAILED
+,,,,,,,
+Start listener action : sampleBeforeTestSuite,Chrome 146.0.7680.165,,,16-04-2026 11:42:10,16-04-2026 11:42:11,1.035s,PASSED
+,,,,,,,
+Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing,Chrome 146.0.7680.165,"Verify if users can login successful. 
+
+Steps:
+- Click on 'Book Appointment' button to login
+- Input username and password
+- Click on 'Login' button
+
+Expected result:
+'Appointment' section is displayed after successful login",,16-04-2026 11:42:11,16-04-2026 11:42:26,14.252s,PASSED
+"DATA BINDING - {""(Default) Login..."":""TestObject - \u0027Object Repository/Vision_Common/Login_Dialog\u0027"",""(Default) Passw..."":""ThisIsNotAPassword"",""(Default) Usern..."":""John Doe""}",,,,,,,
+"comment(""Story: Login to CURA system"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:11,16-04-2026 11:42:12,0.022s,PASSED
+"comment(""Given that the user has the valid login information"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:12,16-04-2026 11:42:12,0.002s,PASSED
+openBrowser(G_SiteURL),Chrome 146.0.7680.165,,,16-04-2026 11:42:12,16-04-2026 11:42:20,8.296s,PASSED
+maximizeWindow(),Chrome 146.0.7680.165,,,16-04-2026 11:42:20,16-04-2026 11:42:20,0.338s,PASSED
+"click(findTestObject(""Page_CuraHomepage/btn_MakeAppointment""))",Chrome 146.0.7680.165,,,16-04-2026 11:42:20,16-04-2026 11:42:21,0.661s,PASSED
+"takeElementScreenshotAsCheckpoint(""Login Dialog Origin"", LoginObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:21,16-04-2026 11:42:21,0.562s,PASSED
+takeElementScreenshot(LoginObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:21,16-04-2026 11:42:22,0.376s,PASSED
+"takeScreenshot(""Take screentshot TC1"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:22,16-04-2026 11:42:22,0.314s,PASSED
+"setText(findTestObject(""Page_Login/txt_UserName""), Username)",Chrome 146.0.7680.165,,,16-04-2026 11:42:22,16-04-2026 11:42:23,0.631s,PASSED
+"setText(findTestObject(""Page_Login/txt_Password""), Password)",Chrome 146.0.7680.165,,,16-04-2026 11:42:23,16-04-2026 11:42:23,0.526s,PASSED
+"takeElementScreenshotAsCheckpoint(""Login Dialog With Data"", LoginObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:23,16-04-2026 11:42:24,0.371s,PASSED
+takeElementScreenshot(LoginObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:24,16-04-2026 11:42:24,0.372s,PASSED
+"takeScreenshot(""Take screentshot with data TC1"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:24,16-04-2026 11:42:24,0.300s,PASSED
+"comment(""When he logins to CURA system"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:24,16-04-2026 11:42:24,0.002s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Chrome 146.0.7680.165,,,16-04-2026 11:42:24,16-04-2026 11:42:25,0.261s,PASSED
+"comment(""Then he should be able to login successfully"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:25,16-04-2026 11:42:25,0.002s,PASSED
+"landingPage = verifyElementPresent(findTestObject(""Page_CuraAppointment/div_Appointment""), G_Timeout)",Chrome 146.0.7680.165,,,16-04-2026 11:42:25,16-04-2026 11:42:26,0.967s,PASSED
+closeBrowser(),Chrome 146.0.7680.165,,,16-04-2026 11:42:26,16-04-2026 11:42:26,0.099s,PASSED
+Start listener action : terminateRunningWebDrivers,Chrome 146.0.7680.165,,,16-04-2026 11:42:26,16-04-2026 11:42:26,0.037s,PASSED
+,,,,,,,
+Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing,Chrome 146.0.7680.165,"Verify if users can book an appointment sucessfully.
+Pre-condition: Users have already logged in
+
+Steps:
+- Fill in appoinment's information
+- Click on appointment's button
+
+Expected results:
+Appointment Confirmation page is displayed",,16-04-2026 11:42:26,16-04-2026 11:42:46,20.848s,FAILED
+"DATA BINDING - {""(Default) Medic..."":""TestObject - \u0027Object Repository/Vision_Common/Medicare_Choices\u0027"",""(Default) Comme..."":""TestObject - \u0027Object Repository/Vision_Common/Comment_Label\u0027"",""(Default) MakeA..."":""TestObject - \u0027Object Repository/Vision_Common/Make_Appointment_Label\u0027"",""(Default) Appoi..."":""TestObject - \u0027Object Repository/Vision_Common/Make_Appointment_Dialog\u0027"",""(Default) Facil..."":""TestObject - \u0027Object Repository/Vision_Common/Facility_Combobox\u0027"",""(Default) DateO..."":""TestObject - \u0027Object Repository/Vision_Common/Date_Input\u0027""}",,,,,,,
+"comment(""Story: Book an appointment"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:26,16-04-2026 11:42:26,0.001s,PASSED
+"comment(""Given that the user has logged into their account"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:26,16-04-2026 11:42:26,0.002s,PASSED
+openBrowser(G_SiteURL),Chrome 146.0.7680.165,,,16-04-2026 11:42:26,16-04-2026 11:42:32,6.681s,PASSED
+maximizeWindow(),Chrome 146.0.7680.165,,,16-04-2026 11:42:32,16-04-2026 11:42:33,0.326s,PASSED
+"callTestCase(findTestCase(""Common Test Cases/Login""), [""Username"":""John Doe"", ""Password"":""ThisIsNotAPassword""], STOP_ON_FAILURE)",Chrome 146.0.7680.165,,,16-04-2026 11:42:33,16-04-2026 11:42:36,3.372s,PASSED
+"comment(""And Appointment page is displayed"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:36,16-04-2026 11:42:36,0.002s,PASSED
+"takeElementScreenshotAsCheckpoint(""Appointment Dialog Origin"", AppointmentDialogObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:36,16-04-2026 11:42:37,0.478s,PASSED
+takeElementScreenshot(AppointmentDialogObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:37,16-04-2026 11:42:37,0.453s,PASSED
+"takeScreenshot(""Take screentshot Appointment TC2"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:37,16-04-2026 11:42:37,0.310s,PASSED
+"selectOptionByLabel(findTestObject(""Page_CuraAppointment/lst_Facility""), ""Hongkong CURA Healthcare Center"", false)",Chrome 146.0.7680.165,,,16-04-2026 11:42:37,16-04-2026 11:42:38,0.521s,PASSED
+"takeElementScreenshotAsCheckpoint(""Facilty"", FacilityObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:38,16-04-2026 11:42:38,0.286s,PASSED
+takeElementScreenshot(FacilityObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:38,16-04-2026 11:42:38,0.262s,PASSED
+"takeScreenshot(""Take screentshot Facilty TC2"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:38,16-04-2026 11:42:39,0.294s,PASSED
+"check(findTestObject(""Page_CuraAppointment/chk_Medicaid""))",Chrome 146.0.7680.165,,,16-04-2026 11:42:39,16-04-2026 11:42:39,0.277s,PASSED
+"takeElementScreenshotAsCheckpoint(""Medicare"", MedicareChoicesObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:39,16-04-2026 11:42:39,0.280s,PASSED
+takeElementScreenshot(MedicareChoicesObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:39,16-04-2026 11:42:40,0.475s,PASSED
+"takeScreenshot(""Take screentshot Medicare TC2"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:40,16-04-2026 11:42:40,0.297s,PASSED
+"check(findTestObject(""Page_CuraAppointment/chk_Readmission""))",Chrome 146.0.7680.165,,,16-04-2026 11:42:40,16-04-2026 11:42:40,0.263s,PASSED
+"setText(findTestObject(""Page_CuraAppointment/txt_VisitDate""), ""27/12/2016"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:40,16-04-2026 11:42:41,0.533s,PASSED
+click(CommentLabelObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:41,16-04-2026 11:42:41,0.459s,PASSED
+"takeElementScreenshotAsCheckpoint(""Visit Date"", DateObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:41,16-04-2026 11:42:42,0.557s,PASSED
+takeElementScreenshot(DateObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:42,16-04-2026 11:42:42,0.283s,PASSED
+"takeScreenshot(""Take screentshot Visit Date TC2"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:42,16-04-2026 11:42:43,0.360s,PASSED
+"setText(findTestObject(""Page_CuraAppointment/txt_Comment""), ""Please make appointment as soon as possible."")",Chrome 146.0.7680.165,,,16-04-2026 11:42:43,16-04-2026 11:42:43,0.535s,PASSED
+"comment(""When he fills in valid information in Appointment page"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:43,16-04-2026 11:42:43,0.001s,PASSED
+if (Random().nextBoolean()),Chrome 146.0.7680.165,,,16-04-2026 11:42:43,16-04-2026 11:42:43,0.010s,PASSED
+"takeElementScreenshotAsCheckpoint(""Appointment Dialog With Data"", AppointmentDialogObject)",Chrome 146.0.7680.165,,,16-04-2026 11:42:43,16-04-2026 11:42:44,0.666s,PASSED
+takeElementScreenshot(AppointmentDialogObject),Chrome 146.0.7680.165,,,16-04-2026 11:42:44,16-04-2026 11:42:44,0.434s,PASSED
+"takeScreenshot(""Take screentshot Appointment Dialog With Data TC2"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:44,16-04-2026 11:42:44,0.299s,PASSED
+"click(findTestObject(""Page_CuraAppointment/btn_BookAppointment""))",Chrome 146.0.7680.165,,,16-04-2026 11:42:44,16-04-2026 11:42:45,0.258s,PASSED
+"takeFullPageScreenshotAsCheckpoint(""Review Appoitment"")",Chrome 146.0.7680.165,,,16-04-2026 11:42:45,16-04-2026 11:42:46,1.348s,PASSED
+"verifyTextPresent(""Appointment Confirmation"", false)",Chrome 146.0.7680.165,,,16-04-2026 11:42:46,16-04-2026 11:42:46,0.353s,FAILED
+Start listener action : terminateRunningWebDrivers,Chrome 146.0.7680.165,,,16-04-2026 11:42:46,16-04-2026 11:42:46,0.055s,PASSED

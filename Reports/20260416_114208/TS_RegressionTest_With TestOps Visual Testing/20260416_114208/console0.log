@@ -1,0 +1,230 @@
+2026-04-16 11:42:10.422 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio.app/Contents/Eclipse/configuration/org.eclipse.osgi/150/0/.cp/resources/logback/logback-execution.xml
+2026-04-16 11:42:10.423 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/lieu.huynh/Downloads/testops-visual-testing-sample-master/Include/config/log.properties
+2026-04-16 11:42:10.760 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_RegressionTest_With TestOps Visual Testing
+2026-04-16 11:42:10.799 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = lieuht
+2026-04-16 11:42:10.800 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TestOps Visual Testing Sample
+2026-04-16 11:42:10.800 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = lieu.huynh - 10.18.45.109
+2026-04-16 11:42:10.801 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-04-16 11:42:10.801 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.18.45.109
+2026-04-16 11:42:10.802 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-16 11:42:11.888 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-16 11:42:11.888 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing
+2026-04-16 11:42:11.917 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Username = John Doe
+2026-04-16 11:42:11.930 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Password = ThisIsNotAPassword
+2026-04-16 11:42:11.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) LoginObject = TestObject - 'Object Repository/Vision_Common/Login_Dialog'
+2026-04-16 11:42:11.998 DEBUG essful Login_With TestOps Visual Testing - 1: comment("Story: Login to CURA system")
+2026-04-16 11:42:12.019 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Story: Login to CURA system
+2026-04-16 11:42:12.020 DEBUG essful Login_With TestOps Visual Testing - 2: comment("Given that the user has the valid login information")
+2026-04-16 11:42:12.022 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Given that the user has the valid login information
+2026-04-16 11:42:12.023 DEBUG essful Login_With TestOps Visual Testing - 3: openBrowser(G_SiteURL)
+2026-04-16 11:42:12.110 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-16 11:42:12.123 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-16 11:42:14.296 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 01342d8c07e5afd352c96aa95ad528f7
+2026-04-16 11:42:14.296 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-04-16 11:42:14.297 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-04-16 11:42:14.297 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-16 11:42:14.298 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-16 11:42:20.318 DEBUG essful Login_With TestOps Visual Testing - 4: maximizeWindow()
+2026-04-16 11:42:20.657 DEBUG essful Login_With TestOps Visual Testing - 5: click(findTestObject("Page_CuraHomepage/btn_MakeAppointment"))
+2026-04-16 11:42:21.317 DEBUG essful Login_With TestOps Visual Testing - 6: takeElementScreenshotAsCheckpoint("Login Dialog Origin", LoginObject)
+2026-04-16 11:42:21.335 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:21.832 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:21.879 DEBUG essful Login_With TestOps Visual Testing - 7: takeElementScreenshot(LoginObject)
+2026-04-16 11:42:21.883 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:22.222 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:22.256 DEBUG essful Login_With TestOps Visual Testing - 8: takeScreenshot("Take screentshot TC1")
+2026-04-16 11:42:22.570 DEBUG essful Login_With TestOps Visual Testing - 9: setText(findTestObject("Page_Login/txt_UserName"), Username)
+2026-04-16 11:42:23.201 DEBUG essful Login_With TestOps Visual Testing - 10: setText(findTestObject("Page_Login/txt_Password"), Password)
+2026-04-16 11:42:23.727 DEBUG essful Login_With TestOps Visual Testing - 11: takeElementScreenshotAsCheckpoint("Login Dialog With Data", LoginObject)
+2026-04-16 11:42:23.729 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:24.061 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:24.097 DEBUG essful Login_With TestOps Visual Testing - 12: takeElementScreenshot(LoginObject)
+2026-04-16 11:42:24.099 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:24.438 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:24.469 DEBUG essful Login_With TestOps Visual Testing - 13: takeScreenshot("Take screentshot with data TC1")
+2026-04-16 11:42:24.770 DEBUG essful Login_With TestOps Visual Testing - 14: comment("When he logins to CURA system")
+2026-04-16 11:42:24.772 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - When he logins to CURA system
+2026-04-16 11:42:24.772 DEBUG essful Login_With TestOps Visual Testing - 15: click(findTestObject("Page_Login/btn_Login"))
+2026-04-16 11:42:25.034 DEBUG essful Login_With TestOps Visual Testing - 16: comment("Then he should be able to login successfully")
+2026-04-16 11:42:25.035 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Then he should be able to login successfully
+2026-04-16 11:42:25.035 DEBUG essful Login_With TestOps Visual Testing - 17: landingPage = verifyElementPresent(findTestObject("Page_CuraAppointment/div_Appointment"), G_Timeout)
+2026-04-16 11:42:26.003 DEBUG essful Login_With TestOps Visual Testing - 18: closeBrowser()
+2026-04-16 11:42:26.140 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Main Test Cases/TC1_Verify Successful Login_With TestOps Visual Testing
+2026-04-16 11:42:26.144 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-16 11:42:26.144 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing
+2026-04-16 11:42:26.183 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) FacilityObject = TestObject - 'Object Repository/Vision_Common/Facility_Combobox'
+2026-04-16 11:42:26.188 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) DateObject = TestObject - 'Object Repository/Vision_Common/Date_Input'
+2026-04-16 11:42:26.196 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) CommentObject = TestObject - 'Object Repository/Vision_Common/Comment_Input'
+2026-04-16 11:42:26.201 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) MedicareChoicesObject = TestObject - 'Object Repository/Vision_Common/Medicare_Choices'
+2026-04-16 11:42:26.205 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) AppointmentDialogObject = TestObject - 'Object Repository/Vision_Common/Make_Appointment_Dialog'
+2026-04-16 11:42:26.210 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) CommentLabelObject = TestObject - 'Object Repository/Vision_Common/Comment_Label'
+2026-04-16 11:42:26.214 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) MakeAppointmentLabel = TestObject - 'Object Repository/Vision_Common/Make_Appointment_Label'
+2026-04-16 11:42:26.252 DEBUG  Appointment_With TestOps Visual Testing - 1: comment("Story: Book an appointment")
+2026-04-16 11:42:26.254 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Story: Book an appointment
+2026-04-16 11:42:26.254 DEBUG  Appointment_With TestOps Visual Testing - 2: comment("Given that the user has logged into their account")
+2026-04-16 11:42:26.256 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Given that the user has logged into their account
+2026-04-16 11:42:26.256 DEBUG  Appointment_With TestOps Visual Testing - 3: openBrowser(G_SiteURL)
+2026-04-16 11:42:26.258 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-16 11:42:26.259 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-16 11:42:27.616 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4dc90ec7a4f645bbe84aa6533c806605
+2026-04-16 11:42:27.617 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-04-16 11:42:27.617 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-04-16 11:42:27.617 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-16 11:42:27.617 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-16 11:42:32.937 DEBUG  Appointment_With TestOps Visual Testing - 4: maximizeWindow()
+2026-04-16 11:42:33.264 DEBUG  Appointment_With TestOps Visual Testing - 5: callTestCase(findTestCase("Common Test Cases/Login"), ["Username":"John Doe", "Password":"ThisIsNotAPassword"], STOP_ON_FAILURE)
+2026-04-16 11:42:33.330 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-16 11:42:33.330 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Common Test Cases/Login
+2026-04-16 11:42:33.334 INFO  c.k.katalon.core.main.TestCaseExecutor   - Username = John Doe
+2026-04-16 11:42:33.334 INFO  c.k.katalon.core.main.TestCaseExecutor   - Password = ThisIsNotAPassword
+2026-04-16 11:42:33.354 DEBUG testcase.Login                           - 1: click(findTestObject("Page_CuraHomepage/btn_MakeAppointment"))
+2026-04-16 11:42:33.973 DEBUG testcase.Login                           - 2: setText(findTestObject("Page_Login/txt_UserName"), Username)
+2026-04-16 11:42:34.809 DEBUG testcase.Login                           - 3: setText(findTestObject("Page_Login/txt_Password"), Password)
+2026-04-16 11:42:35.334 DEBUG testcase.Login                           - 4: click(findTestObject("Page_Login/btn_Login"))
+2026-04-16 11:42:35.625 DEBUG testcase.Login                           - 5: landingPage = verifyElementPresent(findTestObject("Page_CuraAppointment/div_Appointment"), G_Timeout)
+2026-04-16 11:42:36.633 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Common Test Cases/Login
+2026-04-16 11:42:36.633 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-16 11:42:36.637 DEBUG  Appointment_With TestOps Visual Testing - 6: comment("And Appointment page is displayed")
+2026-04-16 11:42:36.638 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - And Appointment page is displayed
+2026-04-16 11:42:36.639 DEBUG  Appointment_With TestOps Visual Testing - 7: takeElementScreenshotAsCheckpoint("Appointment Dialog Origin", AppointmentDialogObject)
+2026-04-16 11:42:36.640 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:37.055 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:37.117 DEBUG  Appointment_With TestOps Visual Testing - 8: takeElementScreenshot(AppointmentDialogObject)
+2026-04-16 11:42:37.118 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:37.504 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:37.570 DEBUG  Appointment_With TestOps Visual Testing - 9: takeScreenshot("Take screentshot Appointment TC2")
+2026-04-16 11:42:37.880 DEBUG  Appointment_With TestOps Visual Testing - 10: selectOptionByLabel(findTestObject("Page_CuraAppointment/lst_Facility"), "Hongkong CURA Healthcare Center", false)
+2026-04-16 11:42:38.401 DEBUG  Appointment_With TestOps Visual Testing - 11: takeElementScreenshotAsCheckpoint("Facilty", FacilityObject)
+2026-04-16 11:42:38.403 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:38.684 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:38.687 DEBUG  Appointment_With TestOps Visual Testing - 12: takeElementScreenshot(FacilityObject)
+2026-04-16 11:42:38.691 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:38.948 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:38.950 DEBUG  Appointment_With TestOps Visual Testing - 13: takeScreenshot("Take screentshot Facilty TC2")
+2026-04-16 11:42:39.244 DEBUG  Appointment_With TestOps Visual Testing - 14: check(findTestObject("Page_CuraAppointment/chk_Medicaid"))
+2026-04-16 11:42:39.522 DEBUG  Appointment_With TestOps Visual Testing - 15: takeElementScreenshotAsCheckpoint("Medicare", MedicareChoicesObject)
+2026-04-16 11:42:39.523 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:39.799 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:39.801 DEBUG  Appointment_With TestOps Visual Testing - 16: takeElementScreenshot(MedicareChoicesObject)
+2026-04-16 11:42:39.803 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:40.275 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:40.277 DEBUG  Appointment_With TestOps Visual Testing - 17: takeScreenshot("Take screentshot Medicare TC2")
+2026-04-16 11:42:40.573 DEBUG  Appointment_With TestOps Visual Testing - 18: check(findTestObject("Page_CuraAppointment/chk_Readmission"))
+2026-04-16 11:42:40.837 DEBUG  Appointment_With TestOps Visual Testing - 19: setText(findTestObject("Page_CuraAppointment/txt_VisitDate"), "27/12/2016")
+2026-04-16 11:42:41.370 DEBUG  Appointment_With TestOps Visual Testing - 20: click(CommentLabelObject)
+2026-04-16 11:42:41.829 DEBUG  Appointment_With TestOps Visual Testing - 21: takeElementScreenshotAsCheckpoint("Visit Date", DateObject)
+2026-04-16 11:42:41.830 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:42.382 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:42.386 DEBUG  Appointment_With TestOps Visual Testing - 22: takeElementScreenshot(DateObject)
+2026-04-16 11:42:42.387 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:42.666 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:42.669 DEBUG  Appointment_With TestOps Visual Testing - 23: takeScreenshot("Take screentshot Visit Date TC2")
+2026-04-16 11:42:43.029 DEBUG  Appointment_With TestOps Visual Testing - 24: setText(findTestObject("Page_CuraAppointment/txt_Comment"), "Please make appointment as soon as possible.")
+2026-04-16 11:42:43.564 DEBUG  Appointment_With TestOps Visual Testing - 25: comment("When he fills in valid information in Appointment page")
+2026-04-16 11:42:43.564 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - When he fills in valid information in Appointment page
+2026-04-16 11:42:43.565 DEBUG  Appointment_With TestOps Visual Testing - 26: if (Random().nextBoolean())
+2026-04-16 11:42:43.568 DEBUG  Appointment_With TestOps Visual Testing - 1: executeJavaScript("document.querySelector("#appointment > div > div > div > h2").textContent = "Make New Appointment"", null)
+2026-04-16 11:42:43.575 DEBUG  Appointment_With TestOps Visual Testing - 27: takeElementScreenshotAsCheckpoint("Appointment Dialog With Data", AppointmentDialogObject)
+2026-04-16 11:42:43.576 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:44.179 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:44.241 DEBUG  Appointment_With TestOps Visual Testing - 28: takeElementScreenshot(AppointmentDialogObject)
+2026-04-16 11:42:44.242 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-16 11:42:44.614 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:44.675 DEBUG  Appointment_With TestOps Visual Testing - 29: takeScreenshot("Take screentshot Appointment Dialog With Data TC2")
+2026-04-16 11:42:44.974 DEBUG  Appointment_With TestOps Visual Testing - 30: click(findTestObject("Page_CuraAppointment/btn_BookAppointment"))
+2026-04-16 11:42:45.232 DEBUG  Appointment_With TestOps Visual Testing - 31: takeFullPageScreenshotAsCheckpoint("Review Appoitment")
+2026-04-16 11:42:46.210 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2026-04-16 11:42:46.581 DEBUG  Appointment_With TestOps Visual Testing - 32: verifyTextPresent("Appointment Confirmation", false)
+2026-04-16 11:42:46.822 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Text 'Appointment Confirmation' is not present on page  (Root cause: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+2026-04-16 11:42:46.933 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify text 'Appointment Confirmation' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+)
+2026-04-16 11:42:46.935 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Appointment Confirmation' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1824)
+	at TC2_Verify Successful Appointment_With TestOps Visual Testing.run(TC2_Verify Successful Appointment_With TestOps Visual Testing:82)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Text 'Appointment Confirmation' is not present on page 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+
+2026-04-16 11:42:46.992 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Main Test Cases/TC2_Verify Successful Appointment_With TestOps Visual Testing
+2026-04-16 11:42:52.009 WARN  c.k.k.core.webui.driver.DriverFactory    - Failed to close browser: Timed out waiting for driver server to stop.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.7.3', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [4dc90ec7a4f645bbe84aa6533c806605, quit {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: /var/folders/zl/n_qsp7_s35v...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59285}, goog:processID: 55670, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:59285/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:24792/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4dc90ec7a4f645bbe84aa6533c806605
+2026-04-16 11:42:52.031 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-04-16 11:42:52.031 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_RegressionTest_With TestOps Visual Testing
+2026-04-16 11:42:52.031 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================
